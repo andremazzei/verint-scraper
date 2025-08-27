@@ -1,0 +1,20 @@
+1. INSTALL REQUIREMENTS:
+  - Open and run install.py
+
+2. SETUP:
+  - Open VERINT_SCRAPPER.py
+  - Add the default year
+  - Add username (telus international email)
+  - Generate and add the JASON for the reports to download
+    https://docs.google.com/spreadsheets/d/1fBV4Tl4aJK9ooEH8xcnrZmrBfmhcBPN9R0UcJJpE4fM
+
+3. RUN VERINT SCRAPPER:
+  - Run VERINT_SCRAPPER.py
+  - Wait for the auth screen
+  - Enter password
+  - Enter YubiKey
+  - The reports will be downloaded into the Downloads folder
+
+
+
+Created by André Mazzei
